@@ -1489,8 +1489,8 @@
     "jailed": false,
     "consensusPubKey": "hHlbXTiOzwqrruAiRSI9oc8qiuDvOy9Oss27EvnmxfY=",
     "status": "Bonded",
-    "tokens": "6025691.624326949240350474",
-    "delegatorShares": "6025691624326949240350474",
+    "tokens": "6047150.014824385072350474",
+    "delegatorShares": "6047150014824385072350474",
     "description": {
       "moniker": "Kraken02",
       "identity": "F748A43D5B6066ED",
@@ -3595,8 +3595,8 @@
     "jailed": false,
     "consensusPubKey": "VCvzxpCJVwkcgFwC7nYTY0bLN3rYZ8b1ZxHVR2+fKJ0=",
     "status": "Bonded",
-    "tokens": "1379115.388856187832163107",
-    "delegatorShares": "1379115388856187832163107",
+    "tokens": "1379115.517196852231578945",
+    "delegatorShares": "1379115517196852231578945",
     "description": {
       "moniker": "Nansen | Stake to Stack Points",
       "identity": "B833F689F4C9727A61CB4628B9A66E826BCF9A28",
@@ -5215,8 +5215,8 @@
     "jailed": false,
     "consensusPubKey": "gWLtouk6H+2ECuJ3BQMOAvJU7hFMnwyE5pWyvacCrfE=",
     "status": "Bonded",
-    "tokens": "1180040.468701086874073848",
-    "delegatorShares": "1180040468701086874073848",
+    "tokens": "1180051.239782689761160942",
+    "delegatorShares": "1180051239782689761160942",
     "description": {
       "moniker": "Core ONE",
       "identity": "08D61484FF26B324",
