@@ -1003,8 +1003,8 @@
     "jailed": false,
     "consensusPubKey": "1mF7OEpB9A60O0e+64pICbqS/nN8VnsVfoySMEW2w1Q=",
     "status": "Bonded",
-    "tokens": "5749401482503.891892222215211698",
-    "delegatorShares": "5757459277429479326042746859645.098049760942673864",
+    "tokens": "5749401482503.897014571623890693",
+    "delegatorShares": "5757459277429484455571136028686.517125871454726046",
     "description": {
       "moniker": "InjectiveNode3",
       "identity": "2008DAB643ECF438",
