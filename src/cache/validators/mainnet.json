@@ -1273,8 +1273,8 @@
     "jailed": false,
     "consensusPubKey": "2OXySMXmd0j3qBO7Kl28+hm2O5rnsLd4/HyfDQ6NVi4=",
     "status": "Bonded",
-    "tokens": "686288.048374777565523473",
-    "delegatorShares": "686288048374777565523473",
+    "tokens": "686288.117544482466671966",
+    "delegatorShares": "686288117544482466671966",
     "description": {
       "moniker": "Keplr",
       "identity": "55AE6F8C61BF4749",
@@ -2299,8 +2299,8 @@
     "jailed": false,
     "consensusPubKey": "fkf0KGkfbSbHyNfZe3WO0EHLhHhZRi7eFx6OVacaSUE=",
     "status": "Bonded",
-    "tokens": "618926.852172156181149234",
-    "delegatorShares": "619552594092415563338426.434562140038155888",
+    "tokens": "618930.052172156181149234",
+    "delegatorShares": "619555797327651096911717.274490843639831967",
     "description": {
       "moniker": "Imperator.co",
       "identity": "0878BA6BE556C132",
