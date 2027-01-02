@@ -193,8 +193,8 @@
     "jailed": false,
     "consensusPubKey": "W7XNeQ0LX9klTb3fDlAMPZHe6t3VU7HxinKC7hdIIB0=",
     "status": "Bonded",
-    "tokens": "762865.465240291306033069",
-    "delegatorShares": "762941759416232928564914.441607045031586016",
+    "tokens": "762865.811621139760079713",
+    "delegatorShares": "762942105831722931611862.790903127836184096",
     "description": {
       "moniker": " polkachu.com",
       "identity": "0A6AF02D1557E5B4",
@@ -1273,8 +1273,8 @@
     "jailed": false,
     "consensusPubKey": "2OXySMXmd0j3qBO7Kl28+hm2O5rnsLd4/HyfDQ6NVi4=",
     "status": "Bonded",
-    "tokens": "686400.617544482466671965",
-    "delegatorShares": "686400617544482466671965",
+    "tokens": "686400.73603172783184221",
+    "delegatorShares": "686400736031727831842210",
     "description": {
       "moniker": "Keplr",
       "identity": "55AE6F8C61BF4749",
@@ -4594,8 +4594,8 @@
     "jailed": false,
     "consensusPubKey": "GslFQ2c4WlI1/WTeB9d1Ine0T7IkIhAMG3fmwVtYuGc=",
     "status": "Bonded",
-    "tokens": "1835816.255793307981365468",
-    "delegatorShares": "1835816255793307981365468",
+    "tokens": "1835822.198346307981365468",
+    "delegatorShares": "1835822198346307981365468",
     "description": {
       "moniker": "Kiln",
       "identity": "9B74364A5E526BED",
