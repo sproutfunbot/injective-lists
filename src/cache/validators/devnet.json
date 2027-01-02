@@ -2,7 +2,7 @@
   {
     "operatorAddress": "injvaloper15gnk95hvqrsr343ecqjuv7yf2af9rkdqwmn3tf",
     "jailed": false,
-    "consensusPubKey": "YIkJR9xKWX/Id5Ak6YFFiqDLV+zXcpmR36S7Hbj3AqE=",
+    "consensusPubKey": "jou5y9JLMe0xMcuX79UscRaRhXVZcK3HiVoyrtPFSw4=",
     "status": "Bonded",
     "tokens": "1100",
     "delegatorShares": "1100000000000000000000",
@@ -21,15 +21,15 @@
         "maxRate": "0.2",
         "maxChangeRate": "0.01"
       },
-      "updateTime": "2026-12-31T12:24:06.314Z"
+      "updateTime": "2027-01-02T14:37:36.280Z"
     },
     "minSelfDelegation": "1",
-    "valconsAddress": "injvalcons1se2lmtxwqdjyf3e623d8hgpe5p09ty6pc7vgkf"
+    "valconsAddress": "injvalcons1wrvhmqj4qr6cjsajc3y3jy93geylzt8697y47e"
   },
   {
     "operatorAddress": "injvaloper1lrr6tf29yjz4q8ewjgcd4sjj97mh9xy9cdplrn",
     "jailed": false,
-    "consensusPubKey": "6CDU/WoB7IKAksk0N43CCEyMCJ6Y1nE0elt1uSDSUwQ=",
+    "consensusPubKey": "4ECFYgm8aPU9b4rtYzoMf4FOw5VOyFtOFiixYu9CYWM=",
     "status": "Bonded",
     "tokens": "1000",
     "delegatorShares": "1000000000000000000000",
@@ -48,15 +48,15 @@
         "maxRate": "0.2",
         "maxChangeRate": "0.01"
       },
-      "updateTime": "2026-12-31T12:24:06.314Z"
+      "updateTime": "2027-01-02T14:37:36.280Z"
     },
     "minSelfDelegation": "1",
-    "valconsAddress": "injvalcons1dujgn85szuxaxycrtmy9lsyld8j7j0cgzfrpu0"
+    "valconsAddress": "injvalcons15f2l8cwpzshlzyzyf7f85ty9k57s57arkyx7pt"
   },
   {
     "operatorAddress": "injvaloper1q8nh58utz78ree7e4cnxnvmyt0mrq5wwxfth3j",
     "jailed": false,
-    "consensusPubKey": "AuZtJ6UUmPc/1+7hxX2sMRKMzbNdRQVUSzzVaq3zsRs=",
+    "consensusPubKey": "x/a4tXN6/d8m7YZJlnk0KEAz/HNAJ8v2PHsUQ2uyNI4=",
     "status": "Bonded",
     "tokens": "100",
     "delegatorShares": "100000000000000000000",
@@ -75,9 +75,9 @@
         "maxRate": "0.2",
         "maxChangeRate": "0.01"
       },
-      "updateTime": "2026-12-31T12:24:06.314Z"
+      "updateTime": "2027-01-02T14:37:36.280Z"
     },
     "minSelfDelegation": "1",
-    "valconsAddress": "injvalcons13um2q6xpe74msy8wdkv39csdnpcyxtx8h74czy"
+    "valconsAddress": "injvalcons1t7c3y2cdj6jr683fh7xhuaesx7mhpnv3sdgs60"
   }
 ]
