@@ -490,8 +490,8 @@
     "jailed": false,
     "consensusPubKey": "qQlrpc0uFzO1V4+8kDh/OyuJ0tHEig2IrJHr4WhRYdk=",
     "status": "Bonded",
-    "tokens": "4671618.458554441331682805",
-    "delegatorShares": "4672085666361873691452930.316870581673377251",
+    "tokens": "4671620.181313486799507777",
+    "delegatorShares": "4672087389293212013137450.368980452156402183",
     "description": {
       "moniker": "Injective Foundation 2",
       "identity": "B024F5396537D7A2",
@@ -2434,8 +2434,8 @@
     "jailed": false,
     "consensusPubKey": "4PC7iZ3iYsZ42DztCpKx7LZDyu4lCWgUSEXWJfrxkwY=",
     "status": "Bonded",
-    "tokens": "848004.205582902904280564",
-    "delegatorShares": "848004205582902904280564",
+    "tokens": "849004.205582902904280564",
+    "delegatorShares": "849004205582902904280564",
     "description": {
       "moniker": "miPool",
       "identity": "3FBD726BDD9ABA10",
@@ -3730,8 +3730,8 @@
     "jailed": false,
     "consensusPubKey": "8Zk/1LPmkv+esWKdYiT5utu87xxlV5c94gbedkgNmGc=",
     "status": "Bonded",
-    "tokens": "890830.82774595052027347",
-    "delegatorShares": "890830827745950520273470",
+    "tokens": "888830.82774595052027347",
+    "delegatorShares": "888830827745950520273470",
     "description": {
       "moniker": "Republic",
       "identity": "88931283C8B8D7B8",
@@ -5215,8 +5215,8 @@
     "jailed": false,
     "consensusPubKey": "gWLtouk6H+2ECuJ3BQMOAvJU7hFMnwyE5pWyvacCrfE=",
     "status": "Bonded",
-    "tokens": "1180035.913932113880073074",
-    "delegatorShares": "1180035913932113880073074",
+    "tokens": "1180040.278701086874073848",
+    "delegatorShares": "1180040278701086874073848",
     "description": {
       "moniker": "Core ONE",
       "identity": "08D61484FF26B324",
