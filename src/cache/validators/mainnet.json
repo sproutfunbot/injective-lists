@@ -490,8 +490,8 @@
     "jailed": false,
     "consensusPubKey": "qQlrpc0uFzO1V4+8kDh/OyuJ0tHEig2IrJHr4WhRYdk=",
     "status": "Bonded",
-    "tokens": "4671749.841182148892551255",
-    "delegatorShares": "4672217062129136627086619.931808393847516107",
+    "tokens": "4671760.819548971692013161",
+    "delegatorShares": "4672228041593904119158427.516424185045321568",
     "description": {
       "moniker": "Injective Foundation 2",
       "identity": "B024F5396537D7A2",
@@ -3676,8 +3676,8 @@
     "jailed": false,
     "consensusPubKey": "CArEjK8ICXYv7/KlQVJEgEyufr/oVRDY9hlHrh+HYVw=",
     "status": "Bonded",
-    "tokens": "419375.944392772294913236",
-    "delegatorShares": "419375944392772294913236",
+    "tokens": "419376.195452772294913236",
+    "delegatorShares": "419376195452772294913236",
     "description": {
       "moniker": "Ledger by Bitwise",
       "identity": "38491F730E86F0C5",
@@ -5215,8 +5215,8 @@
     "jailed": false,
     "consensusPubKey": "gWLtouk6H+2ECuJ3BQMOAvJU7hFMnwyE5pWyvacCrfE=",
     "status": "Bonded",
-    "tokens": "1180093.30166793665361729",
-    "delegatorShares": "1180093301667936653617290",
+    "tokens": "1180098.157181802153123943",
+    "delegatorShares": "1180098157181802153123943",
     "description": {
       "moniker": "Core ONE",
       "identity": "08D61484FF26B324",
