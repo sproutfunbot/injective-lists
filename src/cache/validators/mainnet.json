@@ -328,8 +328,8 @@
     "jailed": false,
     "consensusPubKey": "fZqZqbnw0nQBHe76t9qIcvOyyHjoMH3upoHsUqRvcBU=",
     "status": "Bonded",
-    "tokens": "3531628.333403213118053436",
-    "delegatorShares": "3549694532107066130027019.585270884327386091",
+    "tokens": "3531640.820933259382718522",
+    "delegatorShares": "3549707083517616750809688.493198827292559936",
     "description": {
       "moniker": "Everstake",
       "identity": "EF5AC70C00BECEDC",
@@ -4594,8 +4594,8 @@
     "jailed": false,
     "consensusPubKey": "GslFQ2c4WlI1/WTeB9d1Ine0T7IkIhAMG3fmwVtYuGc=",
     "status": "Bonded",
-    "tokens": "1835381.419480240388507509",
-    "delegatorShares": "1835381419480240388507509",
+    "tokens": "1835383.561080260388507509",
+    "delegatorShares": "1835383561080260388507509",
     "description": {
       "moniker": "Kiln",
       "identity": "9B74364A5E526BED",
