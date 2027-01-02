@@ -328,8 +328,8 @@
     "jailed": false,
     "consensusPubKey": "fZqZqbnw0nQBHe76t9qIcvOyyHjoMH3upoHsUqRvcBU=",
     "status": "Bonded",
-    "tokens": "3531790.820933259382718522",
-    "delegatorShares": "3549857850849156127876310.714277222988794449",
+    "tokens": "3531802.199733259382718522",
+    "delegatorShares": "3549869287857903596301415.25380526864844987",
     "description": {
       "moniker": "Everstake",
       "identity": "EF5AC70C00BECEDC",
@@ -706,8 +706,8 @@
     "jailed": false,
     "consensusPubKey": "SekGUayu7CDxcrUcv10Xc5MDKVuOI41gfLMjVq1eUYo=",
     "status": "Bonded",
-    "tokens": "432433.483742457535467624",
-    "delegatorShares": "432866336958657543850154.228542718079096599",
+    "tokens": "432436.492073289716949075",
+    "delegatorShares": "432869348300740530504978.156480886239650154",
     "description": {
       "moniker": "Allnodes",
       "identity": "3999DA33020A4DBC",
@@ -2110,8 +2110,8 @@
     "jailed": false,
     "consensusPubKey": "sr3cYN5N539oQf4RwnG2NV4m5WKIAgio8in03p0gOEk=",
     "status": "Bonded",
-    "tokens": "254191.960593011427592931",
-    "delegatorShares": "254446407000011439029056.069974518829817838",
+    "tokens": "254192.136307199497871683",
+    "delegatorShares": "254446582890089587456235.24714426254109304",
     "description": {
       "moniker": "Trust Nodes",
       "identity": "BA9F9007BD6081F8",
