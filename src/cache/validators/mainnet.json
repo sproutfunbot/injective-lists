@@ -4594,8 +4594,8 @@
     "jailed": false,
     "consensusPubKey": "GslFQ2c4WlI1/WTeB9d1Ine0T7IkIhAMG3fmwVtYuGc=",
     "status": "Bonded",
-    "tokens": "1833714.699066660388507509",
-    "delegatorShares": "1833714699066660388507509",
+    "tokens": "1835381.419480240388507509",
+    "delegatorShares": "1835381419480240388507509",
     "description": {
       "moniker": "Kiln",
       "identity": "9B74364A5E526BED",
@@ -5215,8 +5215,8 @@
     "jailed": false,
     "consensusPubKey": "gWLtouk6H+2ECuJ3BQMOAvJU7hFMnwyE5pWyvacCrfE=",
     "status": "Bonded",
-    "tokens": "1180040.278701086874073848",
-    "delegatorShares": "1180040278701086874073848",
+    "tokens": "1180040.468701086874073848",
+    "delegatorShares": "1180040468701086874073848",
     "description": {
       "moniker": "Core ONE",
       "identity": "08D61484FF26B324",
