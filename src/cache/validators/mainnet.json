@@ -193,8 +193,8 @@
     "jailed": false,
     "consensusPubKey": "W7XNeQ0LX9klTb3fDlAMPZHe6t3VU7HxinKC7hdIIB0=",
     "status": "Bonded",
-    "tokens": "762860.83354594293941565",
-    "delegatorShares": "762937127258668805535197.090307285615857758",
+    "tokens": "762865.465240291306033069",
+    "delegatorShares": "762941759416232928564914.441607045031586016",
     "description": {
       "moniker": " polkachu.com",
       "identity": "0A6AF02D1557E5B4",
@@ -4135,8 +4135,8 @@
     "jailed": true,
     "consensusPubKey": "hEyE4vhUrYhZKL33PogQ2x2GktwXj5VGK2JieVzvetA=",
     "status": "UnBonded",
-    "tokens": "86197.26833806872446135",
-    "delegatorShares": "86283551806342832720549.036251924188149372",
+    "tokens": "86192.636643720357843931",
+    "delegatorShares": "86278915475668280042792.628705608037807519",
     "description": {
       "moniker": "[Shutting down] cosmostation please redelegate",
       "identity": "",
@@ -5215,8 +5215,8 @@
     "jailed": false,
     "consensusPubKey": "gWLtouk6H+2ECuJ3BQMOAvJU7hFMnwyE5pWyvacCrfE=",
     "status": "Bonded",
-    "tokens": "1180051.239782689761160942",
-    "delegatorShares": "1180051239782689761160942",
+    "tokens": "1180073.376839271277185685",
+    "delegatorShares": "1180073376839271277185685",
     "description": {
       "moniker": "Core ONE",
       "identity": "08D61484FF26B324",
