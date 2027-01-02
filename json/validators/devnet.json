@@ -2,21 +2,21 @@
   {
     "moniker": "n0",
     "identity": "E83C7B8E58DC11E0",
-    "valconsAddress": "injvalcons1wrvhmqj4qr6cjsajc3y3jy93geylzt8697y47e",
+    "valconsAddress": "injvalcons1jfhhwwacjzj68hnr79yxtz5k20yahcp4y0evtp",
     "operatorAddress": "injvaloper15gnk95hvqrsr343ecqjuv7yf2af9rkdqwmn3tf",
     "image": "https://s3.amazonaws.com/keybase_processed_uploads/95744180896c7f4c92259f2488994605_360_360.jpg"
   },
   {
     "moniker": "n2",
     "identity": "E83C7B8E58DC11E1",
-    "valconsAddress": "injvalcons15f2l8cwpzshlzyzyf7f85ty9k57s57arkyx7pt",
+    "valconsAddress": "injvalcons1n7dysyh8tzndxnus64gsf27mjrh0nsqryjfn2f",
     "operatorAddress": "injvaloper1lrr6tf29yjz4q8ewjgcd4sjj97mh9xy9cdplrn",
     "image": ""
   },
   {
     "moniker": "n1",
     "identity": "",
-    "valconsAddress": "injvalcons1t7c3y2cdj6jr683fh7xhuaesx7mhpnv3sdgs60",
+    "valconsAddress": "injvalcons1l3lugsjpupqmdgp5py5mku4msgz0qgpeyg8nwx",
     "operatorAddress": "injvaloper1q8nh58utz78ree7e4cnxnvmyt0mrq5wwxfth3j",
     "image": ""
   }

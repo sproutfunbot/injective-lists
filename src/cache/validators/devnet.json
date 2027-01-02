@@ -2,10 +2,10 @@
   {
     "operatorAddress": "injvaloper15gnk95hvqrsr343ecqjuv7yf2af9rkdqwmn3tf",
     "jailed": false,
-    "consensusPubKey": "jou5y9JLMe0xMcuX79UscRaRhXVZcK3HiVoyrtPFSw4=",
+    "consensusPubKey": "qE2W6/SjBRggxPohG7mGNa+ENEsT3TPGCOXEiS2veU4=",
     "status": "Bonded",
-    "tokens": "1999",
-    "delegatorShares": "1999000000000000000000",
+    "tokens": "1100",
+    "delegatorShares": "1100000000000000000000",
     "description": {
       "moniker": "n0",
       "identity": "E83C7B8E58DC11E0",
@@ -21,15 +21,15 @@
         "maxRate": "0.2",
         "maxChangeRate": "0.01"
       },
-      "updateTime": "2027-01-02T14:37:36.280Z"
+      "updateTime": "2027-01-02T16:47:48.787Z"
     },
     "minSelfDelegation": "1",
-    "valconsAddress": "injvalcons1wrvhmqj4qr6cjsajc3y3jy93geylzt8697y47e"
+    "valconsAddress": "injvalcons1jfhhwwacjzj68hnr79yxtz5k20yahcp4y0evtp"
   },
   {
     "operatorAddress": "injvaloper1lrr6tf29yjz4q8ewjgcd4sjj97mh9xy9cdplrn",
     "jailed": false,
-    "consensusPubKey": "4ECFYgm8aPU9b4rtYzoMf4FOw5VOyFtOFiixYu9CYWM=",
+    "consensusPubKey": "HT9AQW6UbdHt3XWh5FHIyy/e/jrWpZQ9CZMK6I6jD2E=",
     "status": "Bonded",
     "tokens": "1000",
     "delegatorShares": "1000000000000000000000",
@@ -48,15 +48,15 @@
         "maxRate": "0.2",
         "maxChangeRate": "0.01"
       },
-      "updateTime": "2027-01-02T14:37:36.280Z"
+      "updateTime": "2027-01-02T16:47:48.787Z"
     },
     "minSelfDelegation": "1",
-    "valconsAddress": "injvalcons15f2l8cwpzshlzyzyf7f85ty9k57s57arkyx7pt"
+    "valconsAddress": "injvalcons1n7dysyh8tzndxnus64gsf27mjrh0nsqryjfn2f"
   },
   {
     "operatorAddress": "injvaloper1q8nh58utz78ree7e4cnxnvmyt0mrq5wwxfth3j",
     "jailed": false,
-    "consensusPubKey": "x/a4tXN6/d8m7YZJlnk0KEAz/HNAJ8v2PHsUQ2uyNI4=",
+    "consensusPubKey": "Lv7LPJ7Se1W2w22/X25Pji9amoewAOTDzAgZszks/LA=",
     "status": "Bonded",
     "tokens": "100",
     "delegatorShares": "100000000000000000000",
@@ -75,9 +75,9 @@
         "maxRate": "0.2",
         "maxChangeRate": "0.01"
       },
-      "updateTime": "2027-01-02T14:37:36.280Z"
+      "updateTime": "2027-01-02T16:47:48.787Z"
     },
     "minSelfDelegation": "1",
-    "valconsAddress": "injvalcons1t7c3y2cdj6jr683fh7xhuaesx7mhpnv3sdgs60"
+    "valconsAddress": "injvalcons1l3lugsjpupqmdgp5py5mku4msgz0qgpeyg8nwx"
   }
 ]
